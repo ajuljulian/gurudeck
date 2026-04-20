@@ -1,0 +1,41 @@
+infra/build/
+infra/terraform.tfvars
+
+# Terraform — local state and provider cache (never commit)
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Angular CLI cache
+.angular/
+
+# Python (Lambda)
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+.idea/
+
+# Local env files (keep *.example committed as templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Test / coverage output
+coverage/
+*.lcov
+.nyc_output/
+
+# Python virtualenvs
+.venv/
+venv/
+ENV/
+
+# Misc logs
+*.log

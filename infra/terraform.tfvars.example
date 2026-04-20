@@ -1,0 +1,14 @@
+# Copy to terraform.tfvars and fill in real values (terraform.tfvars is gitignored).
+# Terraform auto-loads terraform.tfvars from this directory when you run terraform plan/apply.
+
+# AWS region where API Gateway and related resources are created.
+# Must match where you deploy; defaults in variables.tf are us-west-2 if you omit this.
+aws_region = "us-west-2"
+
+# Auth0 tenant issuer URL used for JWT validation (OpenID "iss" claim).
+# Format: https://YOUR_TENANT.<region>.auth0.com/ — trailing slash should match your Auth0 API settings.
+auth0_issuer = "https://YOUR_TENANT.us.auth0.com/"
+
+# API identifier configured in Auth0 (often matches the "Identifier" of your Auth0 API).
+# This is the expected audience ("aud") on access tokens your API accepts.
+auth0_audience = "https://your-api-identifier"
