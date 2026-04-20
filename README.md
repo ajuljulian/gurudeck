@@ -1,7 +1,7 @@
 Simple project to play with Auth0, Amazon API Gateway, AWS Lambdas, and Terraform.
 
 # Architecture Overview
-
+```
 [ Angular SPA (Docker) ]
           |
           |  Authorization: Bearer <JWT>
@@ -14,6 +14,7 @@ Simple project to play with Auth0, Amazon API Gateway, AWS Lambdas, and Terrafor
    ↓             ↓
 [ Node.js ]   [ Python ]
   Lambda        Lambda
+```
 
   # Features
 
@@ -27,7 +28,7 @@ Simple project to play with Auth0, Amazon API Gateway, AWS Lambdas, and Terrafor
 
   # Project Structure
 
-  .
+```
 ├── infra/                  # Terraform
 │   ├── main.tf
 │   ├── variables.tf
@@ -43,6 +44,7 @@ Simple project to play with Auth0, Amazon API Gateway, AWS Lambdas, and Terrafor
 │   ├── src/
 │   ├── Dockerfile
 │   └── docker-compose.yml
+```
 
 # Auth0 Setup
 
